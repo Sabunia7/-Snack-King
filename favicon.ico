@@ -1,0 +1,64 @@
+
+
+## Snack King — High-Conversion Restaurant Website
+
+### Overview
+A single-page, mobile-first website for **Snack King** (Mexican restaurant, Las Vegas) designed to maximize inbound calls and visits. Visual-only — no backend needed. Warm color palette (reds, oranges, fresh fruit tones), rounded UI, high-res placeholder imagery.
+
+---
+
+### Sections (top to bottom)
+
+1. **Sticky Mobile Call Bar** — Fixed bottom bar on mobile with "Call Now" button (tel: link to +1 702-303-0380)
+
+2. **Hero**
+   - Full-width food hero image (placeholder)
+   - Headline: "Fresh Local Mexican Snacks & Smoothies"
+   - Tagline: "4.9 ⭐ Rated by Locals · Las Vegas"
+   - Two CTAs: **Call Now** (primary) + **View Menu** (scroll anchor)
+
+3. **About**
+   - Short local story, friendly tone
+   - "Family-friendly · Local · Trusted" icon badges
+
+4. **Menu Highlights**
+   - Card grid: Tamales, Smoothies, Mangonada, Esquites + more
+   - Each card: placeholder photo, name, short description
+   - "Call to Order" CTA at bottom
+
+5. **How It Works**
+   - 3-step visual: Order → Pick Up → Enjoy
+
+6. **Reviews**
+   - 4.9 star badge prominently displayed
+   - 4–5 review cards with reviewer name, Local Guide badge, star rating, quote
+   - Based on real review patterns from the PRD
+
+7. **Gallery**
+   - Photo grid with bright food placeholder images
+
+8. **Location & Hours**
+   - Embedded Google Map (iframe for 2660 S Maryland Pkwy)
+   - Address, hours, parking info
+   - "Get Directions" button (Google Maps link)
+
+9. **Contact / CTA Footer**
+   - Large click-to-call phone number
+   - Visual-only contact form (Name, Phone, Message — no submission)
+   - "Fast Response" and trust badges
+
+10. **Footer** — Address, phone, hours, copyright
+
+---
+
+### Design
+- **Colors**: Warm red/orange primary, cream/white backgrounds, dark text
+- **Typography**: Modern sans-serif (Inter), bold headings
+- **Style**: Rounded corners, soft shadows, minimal clutter
+- **Responsive**: Mobile-first, sticky call button on mobile
+
+### SEO
+- Title: "Snack King — Fresh Mexican Snacks & Smoothies | Las Vegas"
+- Meta description included
+- Semantic HTML structure
+
